@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Srii Rohit Prakash | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section id="landing">
+    <canvas id="three-bg"></canvas>
+    <div class="intro">
+      <h1>Srii Rohit Prakash</h1>
+      <p>MS CS (AI) | Data Analyst | Full Stack Developer</p>
+      <div class="contact-links">
+        <a href="mailto:sprakash1@binghamton.edu">Email</a>
+        <a href="https://www.linkedin.com/in/" target="_blank">LinkedIn</a>
+        <a href="https://github.com/" target="_blank">GitHub</a>
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <h2>About / Education</h2>
+    <div id="education">
+      <div class="edu-item">
+        <h3>Binghamton University, State University of New York</h3>
+        <p><strong>Master of Science in Computer Science – AI track</strong> <br> Aug 2024 - May 2026<br> GPA: 3.62 / 4</p>
+        <p><em>Relevant Coursework:</em> Design & Analysis of Algorithms, Programming Languages, Machine Learning, Design Patterns, Computer Vision, Systems Programming, Data Mining.</p>
+      </div>
+      <div class="edu-item">
+        <h3>PSG College Of Arts and Science</h3>
+        <p><strong>Bachelor of Science in Computer Science with Data Analytics</strong> <br> Sep 2020 – May 2023<br> GPA: 8.20 / 10</p>
+        <p><em>Relevant Coursework:</em> Artificial Intelligence, Object Oriented Programming, Relational Database Management Systems, Linear Algebra, Probability and Statistics, Optimization Techniques.</p>
+      </div>
+    </div>
+  </section>
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <ul class="skills-list">
+      <li><strong>Programming Languages:</strong> Python, SQL, Java, C, C++, JavaScript, HTML, CSS</li>
+      <li><strong>Libraries & Frameworks:</strong> PyTorch, PyTorch Geometric, Scikit-learn, Pandas, NumPy, Streamlit, NetworkX, Matplotlib, Seaborn, LangChain, React.js, Express.js</li>
+      <li><strong>Tools & Visualization:</strong> Power BI, Tableau, Excel, Jupyter Notebooks</li>
+      <li><strong>Databases:</strong> MongoDB, MySQL, PostgreSQL</li>
+    </ul>
+    <div id="skills-3d"></div>
+  </section>
+  <section id="experience">
+    <h2>Experience</h2>
+    <div id="experience-list">
+      <div class="exp-item">
+        <h3>Prompt Infotech, Data Analyst Internship</h3>
+        <p><em>Coimbatore, India | June 2023 – December 2023</em></p>
+        <ul>
+          <li>Conducted end-to-end data cleaning, transformation, and exploratory analysis using SQL, Excel, and Python to generate actionable insights, directly supporting 3+ strategic decisions across sales and marketing functions.</li>
+          <li>Built and maintained 5+ interactive Power BI dashboards with well-documented metrics and logic, performing trend, cohort, and KPI analysis that improved reporting efficiency by 30% and accelerated data access for cross-functional stakeholders.</li>
+        </ul>
+      </div>
+      <div class="exp-item">
+        <h3>Research Assistant</h3>
+        <p><em>Integrated Predictive and Causal Modeling for Metastasis in Colon Cancer Patients using National Inpatient Sample</em></p>
+        <ul>
+          <li>Large-scale research supervised by Dr. Melissa Zeynep Ertem, leveraging over 40 million records to build a neural network-driven analytics framework for predicting metastasis in colon cancer.</li>
+          <li>Model (AUC: 0.85) enables risk stratification, patient profiling, and subtype discovery to support clinical decision-making and operational planning.</li>
+          <li>Causal inference methods (PSM, IPW) quantify the impact of comorbidities (e.g., obesity, diabetes), enhancing visibility into patient outcomes and informing care workflows.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <div id="projects-list">
+      <div class="project-item">
+        <h3>Real-Time Detection of Denial of Service (DoS) Attacks</h3>
+        <p><em>Python, GNS-3 (Published in Futuristic Trends in Information Technology)</em></p>
+        <ul>
+          <li>Developed a real-time DoS attack detection system for IEEE 802.11 wireless networks targeting MAC layer vulnerabilities, including SYN flood and Short DIFS attacks, using change point detection to identify abnormal traffic patterns caused by malicious nodes.</li>
+          <li>Applied Big Data mining techniques to optimize detection accuracy, reducing false positives by 15% and validating the system through extensive testing across 100+ network scenarios.</li>
+        </ul>
+      </div>
+      <div class="project-item">
+        <h3>SmartFinancial AI</h3>
+        <p><em>Python, React, Node.js, MongoDB, GPT-4, LangChain, Streamlit, LSTM, Alpha Vantage API</em></p>
+        <ul>
+          <li>Built an AI-powered stock advisor that forecasts short-term prices using LSTM models on historical OHLCV data, integrated with real-time stock quotes and financial news via automated API pipelines.</li>
+          <li>Used LangChain and GPT-4 to explain predictions and generate natural language investment advice (“Buy/Sell/Hold”) through a conversational dashboard.</li>
+          <li>Deployed a full-stack system with React, Node.js, and MongoDB for live tracking, modular analytics, and scalable reasoning workflows.</li>
+        </ul>
+      </div>
+      <div class="project-item">
+        <h3>Graph-Augmented Course Recommender with Explainable AI</h3>
+        <p><em>PyTorch Geometric, NetworkX, MongoDB, Streamlit, Pandas</em></p>
+        <ul>
+          <li>Engineered a heterogeneous academic graph comprising 1,000+ students and 200+ courses with multi-relational edges encoding prerequisites, skill mappings, and enrollment history.</li>
+          <li>Trained a GraphSAGE-based GNN for inductive node embedding and link prediction, achieving ~87% accuracy in forecasting suitable course enrollments.</li>
+          <li>Integrated Explainable AI techniques using graph attribution and node similarity to provide interpretable rationales based on skill alignment, prerequisite fulfillment, and peer influence. Utilized MongoDB for graph metadata management and deployed an interactive Streamlit UI enabling real-time personalized recommendations and exploration.</li>
+        </ul>
+      </div>
+      <div class="project-item">
+        <h3>Real-Time Video Tracking using Optical Flow</h3>
+        <p><em>Python, OpenCV, NumPy</em></p>
+        <ul>
+          <li>Developed and benchmarked 5 video tracking models, including Lucas-Kanade (2 DOF & 6 DOF), Matthews-Baker, and pyramid-based tracking.</li>
+          <li>Achieved up to 40% runtime reduction using inverse compositional methods and improved tracking robustness by 30% under occlusion and lighting variation with M-estimators. Validated performance across 3 diverse video sequences with over 750 frames in total.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: sprakash1@binghamton.edu</p>
+    <p>Phone: +1 (607) 774-7837</p>
+    <p>Location: Binghamton, NY</p>
+  </section>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html> 

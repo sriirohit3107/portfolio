@@ -1,0 +1,130 @@
+body, .theme-dark {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #0a0a23 0%, #1a237e 100%);
+  color: #f5f5f5;
+  min-height: 100vh;
+}
+.theme-light {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  color: #181c2f;
+}
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto 40px auto;
+  border-radius: 18px;
+  background: rgba(20, 20, 40, 0.85);
+  box-shadow: 0 4px 32px rgba(0,0,0,0.3);
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+section:hover {
+  box-shadow: 0 8px 48px 0 rgba(0,191,255,0.25), 0 1.5px 8px 0 rgba(0,0,0,0.15);
+  transform: translateY(-2px) scale(1.01);
+}
+.theme-dark section {
+  background: rgba(20, 20, 40, 0.85);
+  color: #f5f5f5;
+}
+.theme-light section {
+  background: rgba(255,255,255,0.92);
+  color: #181c2f;
+}
+h2 {
+  color: #00bfff;
+  margin-bottom: 1em;
+  letter-spacing: 1px;
+}
+.intro {
+  background: rgba(10,10,30,0.7);
+  padding: 40px 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.4);
+  margin: 0 auto;
+  max-width: 600px;
+}
+.theme-dark .intro {
+  background: rgba(10,10,30,0.7);
+}
+.theme-light .intro {
+  background: rgba(255,255,255,0.85);
+  color: #181c2f;
+}
+.contact-links a {
+  color: #00bfff;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s, text-shadow 0.2s;
+  text-shadow: 0 1px 8px #1a237e44;
+}
+.contact-links a:hover {
+  color: #ffb300;
+  text-shadow: 0 2px 16px #00bfff88;
+}
+.theme-dark .contact-links a {
+  color: #00bfff;
+}
+.theme-light .contact-links a {
+  color: #0077b6;
+}
+.skills-list, .projects-list, .experience-list {
+  list-style: none;
+  padding: 0;
+}
+.skills-list li, .project-item, .exp-item {
+  background: rgba(0, 191, 255, 0.08);
+  margin-bottom: 18px;
+  padding: 18px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,191,255,0.07);
+  transition: background 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+.skills-list li:hover, .project-item:hover, .exp-item:hover {
+  background: rgba(0, 191, 255, 0.18);
+  box-shadow: 0 4px 24px rgba(0,191,255,0.13);
+  transform: scale(1.02);
+}
+.theme-dark .skills-list li:hover, .theme-dark .project-item:hover, .theme-dark .exp-item:hover {
+  background: rgba(0, 191, 255, 0.18);
+}
+.theme-light .skills-list li:hover, .theme-light .project-item:hover, .theme-light .exp-item:hover {
+  background: rgba(0, 119, 182, 0.18);
+}
+.project-item h3, .exp-item h3 {
+  color: #7c4dff;
+  margin-bottom: 0.5em;
+}
+.theme-dark .project-item h3, .theme-dark .exp-item h3 {
+  color: #00bfff;
+}
+.theme-light .project-item h3, .theme-light .exp-item h3 {
+  color: #0077b6;
+}
+.project-item p, .exp-item p {
+  color: #b2ebf2;
+}
+.theme-dark .project-item p, .theme-dark .exp-item p {
+  color: #b2ebf2;
+}
+.theme-light .project-item p, .theme-light .exp-item p {
+  color: #0077b6;
+}
+.theme-dark .modal-content {
+  background: #181c2f;
+  color: #f5f5f5;
+}
+.theme-light .modal-content {
+  background: #fff;
+  color: #181c2f;
+}
+.theme-dark .modal-backdrop {
+  background: rgba(10,20,40,0.85);
+}
+.theme-light .modal-backdrop {
+  background: rgba(200,220,255,0.85);
+}
+@media (max-width: 600px) {
+  .intro h1 { font-size: 2rem; }
+  section { padding: 40px 8px; }
+}
